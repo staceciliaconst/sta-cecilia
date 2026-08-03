@@ -1,0 +1,6 @@
+# robots.txt — Landing Construcción
+User-agent: *
+Allow: /
+
+# Ubicación del sitemap (⚠️ reemplazá el dominio)
+Sitemap: https://www.tudominio.com/sitemap.xml
